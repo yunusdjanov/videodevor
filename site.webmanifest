@@ -1,0 +1,17 @@
+{
+  "name": "videodevor.uz",
+  "short_name": "videodevor",
+  "description": "Видеостены, LED экраны и видеонаблюдение в Узбекистане",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
